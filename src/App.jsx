@@ -1,12 +1,14 @@
-import AddPetForm from "./component/AddPetForm/AddPetForm"
-import PetList from "./component/PetList/PetList"
+
+import { Outlet } from "react-router-dom"
+import Navbar from "./component/navbar/Navbar"
 
 
 function App() {
   return (
     <>
-    <AddPetForm/>
-    {/* <PetList/> */}
+  <Navbar/>
+   <hr />
+      <Outlet />  
     </>   
   )
 }
